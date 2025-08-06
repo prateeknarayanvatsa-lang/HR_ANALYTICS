@@ -1,4 +1,4 @@
-# HR_analytics_DashBoard
+# HR_analytics_DashBoard BY prateek narayan vats
 This repository contains a comprehensive HR data analytics project, aimed at uncovering insights into employee demographics, performance, attrition trends, and satisfaction levels. The analysis was performed using Power BI, showcasing data-driven decisions in the HR domain.
 Overview:
 Designed and developed an interactive HR Analytics Dashboard using Power BI to analyze employee attrition trends and provide actionable insights aimed at improving employee retention and satisfaction.
